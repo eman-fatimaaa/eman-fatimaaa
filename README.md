@@ -40,6 +40,7 @@ MySQL, Firebase, Git, Linux, Docker, Vercel, Netlify
 - [LinkedIn](https://www.linkedin.com/in/eman-fatimaaa)
 - [GitHub](https://github.com/eman-fatimaaa)
 - [Email](mailto:emanfatimaaa0@gmail.com)
+- [Portfolio](https://portfolio-eman-1.vercel.app/)
 
 
 ---
