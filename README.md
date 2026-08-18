@@ -1,37 +1,40 @@
 ## Hi there 👋
 
-I’m Eman, a front-end / web developer based in France.
+I'm Eman, a software developer based in France, working across AI, backend, automation, and full-stack development.
 
-I design and build clean, interactive web experiences — from small ideas to full products.  
-If something inspires me, there’s a good chance I’ll prototype it, break it, and rebuild it better.
+I enjoy building practical applications around real problems — from integrating LLMs and external APIs to designing backend services and creating the interfaces around them.
 
-Most of my time goes into writing Vue/React frontends, connecting APIs, and polishing UI details until they feel “right”.
+Currently, I'm especially interested in AI-powered applications, Python automation, API development, and full-stack products.
 
 ---
 
 ## 🛠 About my tech stack
 
 **Languages**  
-Python, JavaScript, TypeScript, Java, SQL, PHP  
+Python · JavaScript · TypeScript · Java · SQL · C# 
 
-**Frameworks & Libraries**  
-Vue.js, Nuxt.js, React, Node.js/Express, FastAPI, Flask  
+**AI & Backend**  
+LLMs · Generative AI · Prompt Engineering · FastAPI · Flask · Node.js · REST APIs 
 
 **Databases & Tools**  
-MySQL, Firebase, Git, Linux, Docker, Vercel, Netlify  
+PostgreSQL · MySQL · MongoDB · Redis · Firebase
 
-**What I enjoy building**  
-- Interactive dashboards  
-- Clean, minimal UIs  
-- API-driven apps with real-world use cases  
+**DevOps & Cloud**  
+Docker · Git · Linux · AWS · Azure · CI/CD · Vercel 
+
+**Frontend**  
+Vue.js · React · Next.js · Tailwind CSS
 
 ---
 
-## 🌙 Fun facts
+## 🚀 What I Like Building
 
-- I’m 100% a night owl — most of my code happens when the world is quiet.  
-- I love turning “school projects” into proper, real-world apps.  
-- I obsess over tiny UI details way more than I probably should.  
+AI and LLM-powered applications
+Python automation and workflow tools
+REST APIs and backend services
+Full-stack web applications
+API integrations and data-driven systems
+Clean, responsive interfaces 
 
 ---
 
